@@ -1,0 +1,157 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* MULTICOLORED BACKGROUND */
+body {
+    min-height: 100vh;
+    background: linear-gradient(45deg, #ff6b6b, #feca57, #48dbfb, #1dd1a1, #f368e0, #5f27cd);
+    background-size: 400% 400%;
+    animation: rainbow 12s ease infinite;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 15px;
+}
+
+@keyframes rainbow {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* TOP LOGO BAR */
+.reg-header {
+    width: 100%;
+    max-width: 500px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(0,0,0,0.7);
+    padding: 12px 15px;
+    border-radius: 10px 10px 0 0;
+}
+
+.reg-logo {
+    color: white;
+    font-size: 26px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.reg-header p {
+    color: white;
+    font-size: 13px;
+}
+
+.reg-login-link {
+    background: #1877f2;
+    color: white;
+    padding: 6px 14px;
+    border-radius: 5px;
+    font-weight: bold;
+    text-decoration: none;
+    margin-left: 5px;
+}
+
+/* HOVER FOR LOGIN LOGO */
+.reg-login-link:hover {
+    background: #ff6b6b;
+    transform: scale(1.05);
+}
+
+.reg-logo:hover {
+    color: #feca57;
+}
+
+/* FORM TITLE */
+h2 {
+    width: 100%;
+    max-width: 500px;
+    background: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 20px;
+    color: #333;
+}
+
+/* THE FORM - CENTERED */
+form {
+    width: 100%;
+    max-width: 500px;
+    background: white;
+    padding: 25px;
+    border-radius: 0 0 10px 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    text-align: center;
+}
+
+/* LABELS IN THE CENTER */
+label {
+    display: block;
+    text-align: center;
+    font-weight: bold;
+    font-size: 14px;
+    color: #333;
+    margin-top: 12px;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* INPUTS IN THE CENTER */
+input, select {
+    width: 90%;
+    padding: 11px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 15px;
+    text-align: center;
+    outline: none;
+}
+
+input:focus, select:focus {
+    border-color: #5f27cd;
+    box-shadow: 0 0 8px #f368e0;
+}
+
+/* BUTTONS */
+input[type="submit"], input[type="reset"] {
+    width: 42%;
+    margin-top: 20px;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 15px;
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+input[type="submit"] {
+    background: #1dd1a1;
+    margin-right: 10px;
+}
+
+input[type="reset"] {
+    background: #ff6b6b;
+}
+
+/* BUTTON HOVERS */
+input[type="submit"]:hover {
+    background: #63b71f;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(50, 6, 121, 0.5);
+}
+
+input[type="reset"]:hover {
+    background: #b00606;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(255,107,107,0.5);
+}
+

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PROJECT 1</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h2>VISITOR REGISTRATION FORM</h2>
+    <form method="POST" action="submit.php">
+        <label for="">FIRST NAME :</label>
+        <input type="text" name="first_name" placeholder="Type First Name" required>
+        <br><br>
+         <label for="">SECOND NAME :</label>
+        <input type="text" name="second_name" placeholder="Type Second Name" required>
+         <br><br>
+         <label for="">NATIONALITY :</label>
+        <input type="text" name="nationality" placeholder="Type in Nationality" required>
+        <br><br>
+        <label for="">Gender :</label>
+        <select name="gender" id="" type="radio">
+            <option value="">Select Gender</option>
+            <option value="Male">Male</option>
+            <option value="Female">Female</option>
+            <option value="Others">Others</option>
+        </select>
+        <br><br>
+        <label for="">DOB :</label>
+        <input type="date" name="dob" placeholder="Date Of Birth" required>
+        <br><br>
+         <label for="">OCCUPATION :</label>
+        <input type="text" name="occupation" placeholder="Occupation" required>
+        <br><br>
+         <label for="">ARRIVAL :</label>
+        <input type="time" name="arrival" placeholder="Select arrival Time" required>
+        <br><br>
+        <label>Host Phone Number</label>
+        <input type="text" name="host_phone" placeholder="e.g. 0594316594" required>
+        <br><br>
+        <button>CLEAR DATA</button>
+        <button>SUBMIT</button>
+    </form>
+    <div class="reg-header">
+    <p>Already have an account? <a href="login.php" class="reg-login-link">Log In</a></p>
+</div>
+
+    
+</body>
+</html>

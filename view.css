@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* MULTICOLORED BACKGROUND - SAME AS REGISTRATION */
+body {
+    min-height: 100vh;
+    background: linear-gradient(45deg, #ff6b6b, #feca57, #48dbfb, #1dd1a1, #f368e0, #5f27cd);
+    background-size: 400% 400%;
+    animation: rainbow 12s ease infinite;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 15px;
+}
+
+@keyframes rainbow {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* TOP LOGO BAR */
+.view-header {
+    width: 100%;
+    max-width: 500px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(0,0,0,0.7);
+    padding: 12px 15px;
+    border-radius: 10px 10px 0 0;
+}
+
+.view-logo {
+    color: white;
+    font-size: 26px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.view-logo:hover {
+    color: #feca57;
+}
+
+/* WELCOME TEXT */
+h2 {
+    width: 100%;
+    max-width: 500px;
+    background: white;
+    text-align: center;
+    padding: 18px 15px 5px 15px;
+    font-size: 24px;
+    color: #333;
+}
+
+/* THE DETAILS CARD - CENTERED */
+.details-card {
+    width: 100%;
+    max-width: 500px;
+    background: white;
+    padding: 10px 25px 25px 25px;
+    border-radius: 0 0 10px 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    text-align: center;
+}
+
+.details-card p {
+    text-align: center;
+    font-size: 16px;
+    color: #333;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.details-card p:last-child {
+    border-bottom: none;
+}
+
+.details-card strong {
+    display: block;
+    text-align: center;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #888;
+    margin-bottom: 3px;
+}
+
+/* LOGOUT BUTTON */
+.logout-btn {
+    display: inline-block;
+    margin-top: 20px;
+    background: #ff6b6b;
+    color: white;
+    padding: 12px 30px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 15px;
+    text-decoration: none;
+    transition: all 0.3s;
+}
+
+.logout-btn:hover {
+    background: #ee5253;
+    transform: scale(1.08);
+    box-shadow: 0 5px 15px rgba(255,107,107,0.5);
+}
+
+.back-btn {
+    display: inline-block;
+    margin-top: 10px;
+    margin-left: 10px;
+    background: #48dbfb;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 15px;
+    text-decoration: none;
+    transition: all 0.3s;
+}
+
+.back-btn:hover {
+    background: #0abde3;
+    transform: scale(1.08);
+}
