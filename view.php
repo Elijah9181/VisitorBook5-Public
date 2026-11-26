@@ -67,7 +67,7 @@ td{padding:12px; border-bottom:1px solid #eee; font-size:14px;}
   <a class="register" href="home.html">+ Register New Visitor</a>
 
   <form class="search-box" method="GET">
-    <input type="text" name="search" placeholder="Search by name or occupation..." value="<?php echo $search; ?>">
+    <input type="text" name="search" placeholder="Search visitor or occupation..." value="<?php echo $search; ?>">
     <button type="submit">Search</button>
   </form>
 
