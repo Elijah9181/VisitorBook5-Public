@@ -44,11 +44,11 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     </div>
 
     <div class="login-card">
-        <h3>Log in to VisitorBook</h3>
+        <h3>Log in after Registration</h3>
         <?php if($error != ""){ echo "<p class='error'>$error</p>"; } ?>
 
         <form method="POST" action="login.php">
-            <input type="text" name="first_name" placeholder="First Name" required>
+            <input type="text" name="first_name" placeholder="Enter First Name" required>
             <input type="date" name="dob" required>
             <p class="hint">Use your Date of Birth as password</p>
             <button type="submit" class="login-btn">Log In</button>
