@@ -55,7 +55,7 @@ td{padding:12px; border-bottom:1px solid #eee; font-size:14px;}
 <div class="header"><b>VisitorBook</b><a href="logout.php">Logout</a></div>
 
 <div class="container">
-  <h2>Welcome, Emmanuel! 👋</h2>
+  <h2>Welcome, Visitor👋</h2>
   <p>Visitor Management Dashboard</p>
 
   <div class="cards">
