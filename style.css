@@ -8,7 +8,7 @@
 /* MULTICOLORED BACKGROUND */
 body {
     min-height: 100vh;
-    background: linear-gradient(45deg, #ff6b6b, #feca57, #48dbfb, #1dd1a1, #f368e0, #5f27cd);
+    background: linear-gradient(45deg, #ff6ba6, #feca57, #48dbfb, #1dd1a1, #0b3d02, #5f27cd);
     background-size: 400% 400%;
     animation: rainbow 12s ease infinite;
     display: flex;
@@ -37,7 +37,7 @@ body {
 }
 
 .reg-logo {
-    color: white;
+    color: rgb(135, 215, 233);
     font-size: 26px;
     font-weight: bold;
     text-decoration: none;
