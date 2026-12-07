@@ -23,7 +23,7 @@ $result = $conn->query($sql);
 </head>
 <body>
 <div class="details-card" style="width: 90%; max-width: 900px;">
-    <h2>Admin - All Visitors</h2>
+    <h2>Administrator - All Visitors</h2>
     <form method="GET">
         <input type="text" name="search" placeholder="Search by name..." value="<?php echo $search; ?>">
         <button type="submit">Search</button>
@@ -41,7 +41,7 @@ $result = $conn->query($sql);
         </tr>
         <?php } ?>
     </table>
-    <br><a href="home.html">Register New</a>
+    <br><a href="home.html">Register As New Member</a>
 </div>
 </body>
 </html>
